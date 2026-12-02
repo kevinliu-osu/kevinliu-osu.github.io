@@ -85,6 +85,7 @@
 	--card-line: 1.45;         /* My Group: line spacing inside each card */
 	--card-gap: 4px;           /* My Group: space after the name and between paragraphs, same in every card */
 	--card-name-gap: 16px;     /* My Group: space after the name in cards with room to spare (site.js) */
+	--news-line: 26px;         /* Home news, Teaching, Activities: one line step, used both inside an item and from item to item (as on the original site) */
 	--pub-trim: 12px;         /* Publications: how much closer together the entries are than one blank line + padding */
 	--title-gap: 30px;         /* main pages: space above the page title (matches the space below it to the line) */
 	--wrap-gap: 20px;          /* space between a picture and the text that wraps around it */
@@ -720,14 +721,22 @@ a strong {
    like the news list on the Home page */
 #sidebar.bulleted li li {
 	position: relative;
-	padding-left: 18px;
+	padding: 0 0 0 18px;
+	line-height: var(--news-line);   /* same line step inside an item and between items, as on Home */
+}
+
+/* each item overlaps the rule above it by that rule's 1px, so the step
+   between items is exactly one line; the last item keeps its full height,
+   so the space after the list is unchanged */
+#sidebar.bulleted li li + li {
+	margin-top: -1px;
 }
 
 #sidebar.bulleted li li::before {
 	content: "";
 	position: absolute;
 	left: 3px;
-	top: calc(7px + 0.825em - 2px);  /* centred on the first line */
+	top: calc(var(--news-line) / 2 - 2px);  /* centred on the first line */
 	width: 4px;
 	height: 4px;
 	border: 1px solid var(--muted);
@@ -1362,21 +1371,26 @@ body #myBtn:focus-visible {
 	content: "";
 	position: absolute;
 	left: 3px;
-	top: calc(8px + 0.85em - 2px);   /* centred on the first line */
+	top: calc(var(--news-line) / 2 - 2px);   /* centred on the first line */
 	width: 4px;
 	height: 4px;
 	border: 1px solid var(--muted);
 	border-radius: 50%;
 }
 
+/* As on the original site, the lines of a long item and the items
+   themselves are the same distance apart: no padding above or below an item,
+   and its rule overlaps the next item's top by its own 1px, so the step from
+   the last line of one item to the first line of the next is exactly one
+   line (--news-line). */
 #sidebar #datalist > li {
 	position: relative;
-	margin: 0;
-	padding: 8px 0 9px 18px;
+	margin: 0 0 -1px;
+	padding: 0 0 0 18px;
 	border-bottom: 1px solid var(--rule-light);
 	color: var(--ink-soft);
 	font-size: 12px;
-	line-height: 1.7;
+	line-height: var(--news-line);
 }
 
 #datalist b {
