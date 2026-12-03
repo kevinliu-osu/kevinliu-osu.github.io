@@ -931,6 +931,10 @@ a strong {
 	pointer-events: none;
 }
 
+.image-frame picture {
+	display: block;
+}
+
 .image-frame img {
 	width: 100%;
 	transition: transform 700ms cubic-bezier(0.2, 0.65, 0.25, 1);
@@ -1747,10 +1751,23 @@ body #myBtn:focus-visible {
 		margin-top: 30px;
 	}
 
+	/* Homepage: the square photo runs the full width of the screen, straight
+	   under the menu bar (-32px = the panel's 28px top padding + the first
+	   section's 4px), with the panel's top spacing again below it */
 	.intro .portrait {
 		float: none;
-		width: 200px;
-		margin: 0 0 22px;
+		width: auto;
+		margin: -32px calc(-1 * var(--gutter)) 28px;
+	}
+
+	.intro .portrait img {
+		aspect-ratio: 1 / 1;
+		height: auto;
+		object-fit: cover;
+	}
+
+	.intro .portrait::after {
+		display: none;               /* no frame line along the screen edges */
 	}
 
 	.facts {

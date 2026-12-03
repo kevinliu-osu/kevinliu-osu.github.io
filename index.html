@@ -24,7 +24,7 @@
 
   <link rel="preload" href="fonts/source-serif-4-400.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin />
-  <link href="style_s.css?v=46" rel="stylesheet" type="text/css" />
+  <link href="style_s.css?v=47" rel="stylesheet" type="text/css" />
   <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
@@ -92,7 +92,10 @@
         <!-- Contact Information + Short Biography (photo on the right, text wraps around it) -->
         <section class="section intro" id="contact" aria-labelledby="contact-heading">
             <figure class="portrait image-frame">
-              <img src="images/kevin_web.jpg" width="246" height="369" alt="Portrait of Jia (Kevin) Liu" />
+              <picture>
+                <source media="(max-width: 680px)" srcset="images/kevin1_small.jpg" width="896" height="896" />
+                <img src="images/kevin_web.jpg" width="246" height="369" alt="Portrait of Jia (Kevin) Liu" />
+              </picture>
             </figure>
 
           <div class="section-label">
