@@ -24,7 +24,7 @@
 
   <link rel="preload" href="fonts/source-serif-4-400.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin />
-  <link href="style_s.css?v=44" rel="stylesheet" type="text/css" />
+  <link href="style_s.css?v=47" rel="stylesheet" type="text/css" />
   <link rel="icon" href="favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
@@ -45,7 +45,7 @@
     "sameAs": [
       "https://www.linkedin.com/in/jia-kevin-liu/",
       "https://scholar.google.com/citations?user=Ofx3dScAAAAJ&hl=en",
-      "https://twitter.com/kevinlauka",
+      "https://x.com/kevinlauka",
       "https://www.facebook.com/Jia.Kevin.Liu"
     ]
   }
@@ -92,7 +92,10 @@
         <!-- Contact Information + Short Biography (photo on the right, text wraps around it) -->
         <section class="section intro" id="contact" aria-labelledby="contact-heading">
             <figure class="portrait image-frame">
-              <img src="images/kevin_web.jpg" width="246" height="369" alt="Portrait of Jia (Kevin) Liu" />
+              <picture>
+                <source media="(max-width: 680px)" srcset="images/kevin1_small.jpg" width="896" height="896" />
+                <img src="images/kevin_web.jpg" width="246" height="369" alt="Portrait of Jia (Kevin) Liu" />
+              </picture>
             </figure>
 
           <div class="section-label">
@@ -108,7 +111,7 @@
               <ul class="social">
                 <li><a href="https://www.linkedin.com/in/jia-kevin-liu/" target="_blank" rel="noopener" title="LinkedIn"><img src="images/linkedin_red.png" alt="LinkedIn" /></a></li>
                 <li><a href="https://scholar.google.com/citations?user=Ofx3dScAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="Google Scholar"><img src="images/googlescholar_red.png" alt="Google Scholar" /></a></li>
-                <li><a href="https://twitter.com/kevinlauka" target="_blank" rel="noopener" title="Twitter / X"><img src="images/twitter_red.png" alt="Twitter / X" /></a></li>
+                <li><a href="https://x.com/kevinlauka" target="_blank" rel="noopener" title="X (Twitter)"><img src="images/x_red.png" alt="X (Twitter)" /></a></li>
                 <li><a href="https://www.facebook.com/Jia.Kevin.Liu" target="_blank" rel="noopener" title="Facebook"><img src="images/facebook_red.png" alt="Facebook" /></a></li>
               </ul>
             </div>
@@ -165,6 +168,7 @@
           </div>
           <div class="section-body">
             <ul id="datalist">
+              <li>A paper on provable and failure-resilient deep learning inference in heterogeneous GPU clusters has been accepted by <b>IEEE INFOCOM 2027</b> (acceptance rate: 16.7%).</li>
               <li>My Ph.D. student Srijith Nair received the prestigious <b>OSU Presidential Fellowship Award 2026</b>. Congratulations!</li>
               <li>A paper on variance-reduced performative optimization has been accepted by <b>Transactions on Machine Learning Research (TMLR)</b> in Oct. 2026.</li>
               <li>A paper on lower-level agnostic bilevel optimization has been accepted by <b>NeurIPS 2026</b> (acceptance rate: 25.7%).</li>
